@@ -1,0 +1,6 @@
+Welcome to the dkdhub-rboard wiki!
+
+= DKDHUB>WiKi
+DKD is a cloud platform for processing heterogeneous data by non-uniform applications.
+
+DKDHUB is a permanent field of a persistently available code.
